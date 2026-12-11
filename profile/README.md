@@ -2,7 +2,7 @@
 
 Open collaboration on AI infrastructure configuration, validation, and operations.
 
-This organization is being set up. Community policies and participation details
+This organization is still being set up. Community policies and participation details
 are available in the [community repository](https://github.com/aicr-project/.github).
 
 - [Contribute](https://github.com/aicr-project/.github/blob/main/CONTRIBUTING.md)
